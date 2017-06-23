@@ -15,13 +15,10 @@ Search engines are programmed to rank websites based on some combination of thei
 
 SWIS-it, a search engine is one such solution for bringing out results to improve search accuracy by understanding the searcher intent and the contextual meaning of terms as they appear in the searchable dataspace to generate more relevant results.
 
-
 ## Goals
 * Extend Google search capabilities to semantic search for documents.
 * Help users provide the most appropriate results.
 * Minimise the time to find relevant results.
-
-## Use Cases
 
 ## Functionality
 SWIS-it works on the assumption that there are certain semantic categories of documents that the user is interested in. Some of these are:
@@ -45,6 +42,7 @@ A user sets up a search query by defining:
 User can then search the index for documents based on queries that combine concepts and categories
 
 ## Technology Stack
+SWIS-it is built on top of the Mongo-Express-Angular2-Node (MEAN) stack with Neo4J as the graph database. Our application is based on the n-tier application architecture. 
 
 
 ### Backlog
