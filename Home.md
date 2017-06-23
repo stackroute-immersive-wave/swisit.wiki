@@ -42,7 +42,11 @@ A user sets up a search query by defining:
 User can then search the index for documents based on queries that combine concepts and categories
 
 ## Technology Stack
-SWIS-it is built on top of the Mongo-Express-Angular2-Node (MEAN) stack with Neo4J as the graph database. Our application is based on the n-tier application architecture. 
+SWIS-it is built on top of Java with Neo4J as the graph database and  Angular2 as front-end. 
+
+**Presentation** The front-end of our application is a Single Page Application (SPA) developed using Angular2. As we are using Angular2, we have a highly modular component-based architecture. 
+
+**Middleware**: We used Java as the server-side platform.
 
 
 ### Backlog
