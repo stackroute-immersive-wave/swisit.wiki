@@ -44,7 +44,7 @@ User can then search the index for documents based on queries that combine conce
 ## Technology Stack
 SWIS-it is built on top of Java with Neo4J as the graph database and  Angular2 as front-end. 
 
-**Presentation** The front-end of our application is a Single Page Application (SPA) developed using Angular2. As we are using Angular2, we have a highly modular component-based architecture. First-time users of the application will instantly see a server rendered view, which greatly improves perceived performance, speed and the overall user experience. 
+**Presentation**: The front-end of our application is a Single Page Application (SPA) developed using Angular2. As we are using Angular2, we have a highly modular component-based architecture. First-time users of the application will instantly see a server rendered view, which greatly improves perceived performance, speed and the overall user experience. 
 
 **Middleware**: We used Spring framework.
 
