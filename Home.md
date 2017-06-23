@@ -44,13 +44,16 @@ User can then search the index for documents based on queries that combine conce
 ## Technology Stack
 SWIS-it is built on top of Java with Neo4J as the graph database and  Angular2 as front-end. 
 
-**Presentation** The front-end of our application is a Single Page Application (SPA) developed using Angular2. As we are using Angular2, we have a highly modular component-based architecture. 
+**Presentation** The front-end of our application is a Single Page Application (SPA) developed using Angular2. As we are using Angular2, we have a highly modular component-based architecture. First-time users of the application will instantly see a server rendered view, which greatly improves perceived performance, speed and the overall user experience. 
 
-**Middleware**: We used Java as the server-side platform.
+**Middleware**: We used Java as the 
 
+We Used:
+* MongoDB to store user information as JSON documents.
+* Neo4J to store our graph ontology divided into Concept and Intent graph.
+* Redis to store the concepts and intents from Neo4J when the application starts. 
 
-### Backlog
-
-**Meaning of SWIS-it**
+**Abbreviation for SWIS-it**
+- Semantic Web Intent Search-it
 
 
