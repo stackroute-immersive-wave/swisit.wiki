@@ -23,7 +23,26 @@ SWIS-it, a search engine is one such solution for bringing out results to improv
 
 ## Use Cases
 
-## Features
+## Functionality
+SWIS-it works on the assumption that there are certain semantic categories of documents that the user is interested in. Some of these are:
+* Introductory material
+* Solved examples
+* Theoretical reference
+* Advanced implementation
+
+Each semantic category can be described by a graph of:
+* Terms – words or phrases encountered in documents of this type
+* Structures – document structures 
+
+The graph links category to terms. There are two kinds of links – indicators and counter-indicators. Each link has a property of weightage. 
+
+A user sets up a search query by defining:
+* Concepts to search for
+* Semantic categories
+* Urls to search in
+* Google app credential to use
+
+User can then search the index for documents based on queries that combine concepts and categories
 
 ## Technology Stack
 
