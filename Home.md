@@ -31,12 +31,12 @@ Each semantic category can be described by a graph of:
 * Terms – words or phrases encountered in documents of this type
 * Structures – document structures 
 
-The graph links category to terms. There are two kinds of links – indicators and counter-indicators. Each link has a property of weightage. 
+The graph links category to terms. There are two kinds of links – indicators and counter-indicators. Each link has a property weight. 
 
 A user sets up a search query by defining:
 * Concepts to search for
 * Semantic categories
-* Urls to search in
+* URLs to search in
 * Google app credential to use
 
 User can then search the index for documents based on queries that combine concepts and categories
