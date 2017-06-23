@@ -46,7 +46,7 @@ SWIS-it is built on top of Java with Neo4J as the graph database and  Angular2 a
 
 **Presentation** The front-end of our application is a Single Page Application (SPA) developed using Angular2. As we are using Angular2, we have a highly modular component-based architecture. First-time users of the application will instantly see a server rendered view, which greatly improves perceived performance, speed and the overall user experience. 
 
-**Middleware**: We used Java as the 
+**Middleware**: We used Spring framework.
 
 We Used:
 * MongoDB to store user information as JSON documents.
