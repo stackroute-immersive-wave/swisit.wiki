@@ -11,9 +11,15 @@ SWIS-it discovers, digests, analyzes and indexes the documents to the most appro
 To create a platform which retrieves and categories documents into semantic categories and store index of these documents.
 
 ## Background
+Search engines are programmed to rank websites based on some combination of their popularity and relevancy in the information they provide and the underlying assumptions about the technology.Many search engines provide customised results based on user's activity history. As a result, websites tend to show only information that agrees with the user's past viewpoint. It also brings out a lot more results than required by the user.
+
+SWIS-it, a search engine is one such solution for bringing out results to improve search accuracy by understanding the searcher intent and the contextual meaning of terms as they appear in the searchable dataspace to generate more relevant results.
+
 
 ## Goals
-
+* Extend Google search capabilities to semantic search for documents.
+* Help users provide the most appropriate results.
+* Minimise the time to find relevant results.
 
 ## Use Cases
 
