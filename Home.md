@@ -5,7 +5,7 @@
 
 # Introduction
 SWIS-it, a semantic search tool, is a crawler-based indexing and retrieval system for web documents.
-SWIS-it discovers, digests, analyzes and indexes the documents to the most appropriate concepts and domain.
+SWIS-it discovers, digests, analyses and indexes the documents to the most appropriate concepts and domain.
 
 ## Objective
 To create a platform which retrieves and categorises documents into semantic categories and store index of these documents.
@@ -64,13 +64,13 @@ The core crawler crawls the whole web and comes along with documents of the URL 
 
 The document parser uses **Jsoup** library to parse through the document. The parser will make every attempt to create a clean parse from the HTML you provide, regardless of whether the HTML is well-formed or not.
 
-In 
+The document received is tokenized according to their tags and the frequency of occurrence of each word in the particular tag is calculated.We have an _**intensity algorithm**_ that calculates the intensity of each word obtained from neo4j.
 
 ****Intent Parser Service****
 
 The purpose of the intent parser is to provide the accurate document corresponding to the concept selected by the user.
 
-In Intent parser we creates the algorithm for calculating the confidence score of the intents, based on the occurrence of terms in particular tags with respect to its intensity that we get from the document parser.
+In Intent parser, we create the algorithm for calculating the confidence score of the intents, based on the occurrence of terms in particular tags with respect to its intensity that we get from the document parser.
 
 The Intent parser then finally inserting the URLs based on the concepts with confidence score and intent in the neo4j graph database.
 
