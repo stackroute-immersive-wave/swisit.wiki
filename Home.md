@@ -75,3 +75,8 @@ In Intent parser, we create the algorithm for calculating the confidence score o
 The Intent parser then finally inserting the URLs based on the concepts with confidence score and intent in the neo4j graph database.
 
 ****Term Bank Service****
+
+****Term Bank Service****
+
+The order of the documents returned by the Intent Parser service is somewhat not relevant to the intent of the user. This is because of the lack of terms present in our database. So, to overcome this we have Term Bank Service.
+This micro-service is basically to enrich our database with more similar terms with their respective weights and the relationships so as to get more accurate results.
