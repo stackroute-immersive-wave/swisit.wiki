@@ -69,6 +69,8 @@ In
 ****Intent Parser Service****
 
 The purpose of the intent parser is to provide the accurate document corresponding to the concept selected by the user.
+
 In Intent parser we creates the algorithm for calculating the confidence score of the intents, based on the occurrence of terms in particular tags with respect to its intensity that we get from the document parser.
+
 The Intent parser then finally inserting the URLs based on the concepts in the neo4j graph database.
 ****Term Bank Service****
