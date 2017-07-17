@@ -66,6 +66,7 @@ The document parser uses Jsoup library to parse through the document. The parser
 
 ****Intent Parser Service****
 
-The purpose of the intent parser is to provide the accurate document corresponding to the concept selected by the user, which we are doing by calculating the confidence score for the intents. 
+The purpose of the intent parser is to provide the accurate document corresponding to the concept selected by the user.Intent parser is calculating the confidence score for the intents, based on the occurence of terms in a particular tags with respect to its intensity that we get from the document praser.
+Intent parser then finally inserting the urls based on the concepts in the neo4j graph database.
 
 ****Term Bank Service****
