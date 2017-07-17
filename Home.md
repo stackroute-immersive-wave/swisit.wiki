@@ -56,7 +56,7 @@ We Used:
 **Abbreviation for SWIS-it**
 - Semantic Web Intent Search-it
 
-## Microservices
+## Micro-services
 
 ****Document Parser Service****
 
@@ -64,7 +64,7 @@ The core crawler crawls the whole web and comes along with documents of the URL 
 
 The document parser uses **Jsoup** library to parse through the document. The parser will make every attempt to create a clean parse from the HTML you provide, regardless of whether the HTML is well-formed or not.
 
-The document received is tokenized according to their tags and the frequency of occurrence of each word in the particular tag is calculated.We have an _**intensity algorithm**_ that calculates the intensity of each word obtained from neo4j.
+The document received is tokenised according to their tags and the frequency of occurrence of each word in the particular tag is calculated.We have an _**intensity algorithm**_ that calculates the intensity of each word obtained from neo4j.
 
 ****Intent Parser Service****
 
@@ -76,7 +76,6 @@ The Intent parser then finally inserting the URLs based on the concepts with con
 
 ****Term Bank Service****
 
-****Term Bank Service****
 
 The order of the documents returned by the Intent Parser service is somewhat not relevant to the intent of the user. This is because of the lack of terms present in our database. So, to overcome this we have Term Bank Service.
 This micro-service is basically to enrich our database with more similar terms with their respective weights and the relationships so as to get more accurate results.
