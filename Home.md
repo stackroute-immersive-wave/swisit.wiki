@@ -66,6 +66,7 @@ We use **Jsoup** library to parse through the document. The parser will make eve
 
 The document received is tokenized according to their tags and the frequency of occurrence of each word in the particular tag is calculated.We have an _**intensity algorithm**_ that calculates the intensity of each word.
 
+The parser creates a document model that is of the form of a HashMap of HashMap consisting of the tag, the word and its intensity that is passed over to the intent parser as well as stored in Mongo so that we do not have to create the document model if the request is received for the same Document.
 
 ****Intent Parser Service****
 
