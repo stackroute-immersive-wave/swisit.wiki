@@ -58,5 +58,7 @@ We Used:
 
 ## Microservices
 
-**TermBank Service**
+****TermBank Service****
 
+
+****Document Parser Service****
