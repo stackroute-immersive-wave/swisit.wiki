@@ -62,6 +62,8 @@ We Used:
 
 
 ****Document Parser Service****
+The core crawler crawls the whole web and comes along with documents of the URL received. The document parser reads over the documents and comes out with the intensity of each word that is obtained from neo4j which are pre declared for a particular intent.
+
 ****Intent Parser Service****
 
 The purpose of the intent parser is to provide the accurate document corresponding to the concept selected by the user, which we are doing by calculating the confidence score for the intents. 
