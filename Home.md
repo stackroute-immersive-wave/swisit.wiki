@@ -64,6 +64,8 @@ The core crawler crawls the whole web and comes along with documents of the URL 
 
 The document parser uses **Jsoup** library to parse through the document. The parser will make every attempt to create a clean parse from the HTML you provide, regardless of whether the HTML is well-formed or not.
 
+In 
+
 ****Intent Parser Service****
 
 The purpose of the intent parser is to provide the accurate document corresponding to the concept selected by the user.The Intent parser is calculating the confidence score for the intents, based on the occurrence of terms in particular tags with respect to its intensity that we get from the document parser.
