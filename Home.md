@@ -62,11 +62,11 @@ We Used:
 
 The core crawler crawls the whole web and comes along with documents of the URL received. The document parser reads over the documents and comes out with the intensity of each word that is obtained from neo4j which are pre declared for a particular intent.
 
-The document parser uses Jsoup library to parse through the document. The parser will make every attempt to create a clean parse from the HTML you provide, regardless of whether the HTML is well-formed or not.
+The document parser uses **Jsoup** library to parse through the document. The parser will make every attempt to create a clean parse from the HTML you provide, regardless of whether the HTML is well-formed or not.
 
 ****Intent Parser Service****
 
-The purpose of the intent parser is to provide the accurate document corresponding to the concept selected by the user.Intent parser is calculating the confidence score for the intents, based on the occurence of terms in a particular tags with respect to its intensity that we get from the document praser.
-Intent parser then finally inserting the urls based on the concepts in the neo4j graph database.
+The purpose of the intent parser is to provide the accurate document corresponding to the concept selected by the user.The Intent parser is calculating the confidence score for the intents, based on the occurrence of terms in particular tags with respect to its intensity that we get from the document parser.
+The Intent parser then finally inserting the URLs based on the concepts in the neo4j graph database.
 
 ****Term Bank Service****
