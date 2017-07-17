@@ -62,9 +62,10 @@ We Used:
 
 The core crawler crawls the whole web and comes along with documents of the URL received. The document parser reads over the documents and comes out with the intensity of each word that is obtained from neo4j which are pre declared for a particular intent.
 
-The document parser uses **Jsoup** library to parse through the document. The parser will make every attempt to create a clean parse from the HTML you provide, regardless of whether the HTML is well-formed or not.
+We use **Jsoup** library to parse through the document. The parser will make every attempt to create a clean parse from the HTML you provide, regardless of whether the HTML is well-formed or not.
 
-The document received is tokenised according to their tags and the frequency of occurrence of each word in the particular tag is calculated.We have an _**intensity algorithm**_ that calculates the intensity of each word obtained from neo4j.
+The document received is tokenized according to their tags and the frequency of occurrence of each word in the particular tag is calculated.We have an _**intensity algorithm**_ that calculates the intensity of each word.
+
 
 ****Intent Parser Service****
 
@@ -72,10 +73,11 @@ The purpose of the intent parser is to provide the accurate document correspondi
 
 In Intent parser, we create the algorithm for calculating the confidence score of the intents, based on the occurrence of terms in particular tags with respect to its intensity that we get from the document parser.
 
-The Intent parser then finally inserting the URLs based on the concepts with confidence score and intent in the neo4j graph database.
+The Intent parser then finally inserts the URLs based on the concepts with confidence score and intent in the neo4j graph database.
 
 ****Term Bank Service****
 
 
 The order of the documents returned by the Intent Parser service is somewhat not relevant to the intent of the user. This is because of the lack of terms present in our database. So, to overcome this we have Term Bank Service.
+
 This micro-service is basically to enrich our database with more similar terms with their respective weights and the relationships so as to get more accurate results.
