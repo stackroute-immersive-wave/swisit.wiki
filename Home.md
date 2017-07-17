@@ -62,3 +62,6 @@ We Used:
 
 
 ****Document Parser Service****
+****Intent Parser Service****
+
+The purpose of intent parser is to provide the accurate document corresponding to the concept selected by the user, which we are doing by calculating the confidence score for the intents. 
