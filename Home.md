@@ -82,3 +82,7 @@ The Intent parser then finally inserts the URLs based on the concepts with confi
 The order of the documents returned by the Intent Parser service is somewhat not relevant to the intent of the user. This is because of the lack of terms present in our database. So, to overcome this we have Term Bank Service.
 
 This micro-service is basically to enrich our database with more similar terms with their respective weights and the relationships so as to get more accurate results.
+
+It used Words API to fetch synonyms and antonyms for a particular term.
+Then the domain expert selects a term to fetch its respective synonyms and antonyms and select the most appropriate synonyms and antonyms for that term and specify the weight for each of the selected ones.
+These synonyms and antonyms then get stored in the database related to their particular intents with the relationship and weight specified.
