@@ -63,7 +63,7 @@ One of the standard problems with Microservices Architecture is the issue of ser
 
 Eureka is a REST (Representational State Transfer) based service  in the AWS cloud for locating services for the purpose of load balancing.Load balancing requires much more sophistication in registering and de-registering servers with load balancer on the fly.
 
-****Eureka Server****: a server where microservices can register themselves so others can discover them.[@EnableEurekaServer]
+****Eureka Server****: a server where microservices can register themselves so others can discover them.Enable[@EnableEurekaServer]
 
 ****Eureka Client**** : It can be a microservice that is ready to work so it registers itself to the Eureka server. That goes to the server and asks for directions to a specific microservice. Enable [@EnableEurekaClient]
 
