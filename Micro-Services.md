@@ -9,6 +9,9 @@
 ***
 
 ****Core Crawler****
+The main goal of the core crawler is to fetch the document related to the urls from the searcher service.
+
+In Core Crawler Service,it reads the entire URL and converted into a document using jsoup. jsoup is a Java library for extracting and manipulating data. The DOM object is created and it stores the document for the urls. These urls are serialized and passed through Kafka to Document Parser.
 
 ***
 
