@@ -6,7 +6,11 @@
 
 
 
+***
+
 ****Core Crawler****
+
+***
 
 ****Document Parser Service****
 
@@ -25,6 +29,8 @@ The purpose of the intent parser is to provide the accurate document correspondi
 In Intent parser, we create the algorithm for calculating the confidence score of the intents, based on the occurrence of terms in particular tags with respect to its intensity that we get from the document parser.
 
 The Intent parser then finally inserts the URLs based on the concepts with confidence score and intent in the neo4j graph database.
+
+***
 
 ****Term Bank Service****
 
