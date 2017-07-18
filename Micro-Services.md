@@ -22,6 +22,8 @@ The document received is tokenized according to their tags and the frequency of 
 
 The parser creates a document model that is of the form of a _**HashMap of HashMap**_ consisting of the tag, the word and its intensity that is passed over to the intent parser as well as stored in Mongo so that we do not have to create the document model if the request is received for the same Document.
 
+***
+
 ****Intent Parser Service****
 
 The purpose of the intent parser is to provide the accurate document corresponding to the concept selected by the user.
