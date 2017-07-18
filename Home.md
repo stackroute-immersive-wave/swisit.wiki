@@ -56,7 +56,6 @@ We Used:
 **Abbreviation for SWIS-it**
 - Semantic Web Intent Search-it
 
-## Micro-services
 
 ## Service Discovery ##
 One of the standard problems with Microservices Architecture is the issue of service discovery.In traditional load balancers which work with servers with well known IP addresses and host names.It is very complicated to specify IP addresses and host name in every MicroServices.So,AWS cloud introduce Netflix’s Eureka is an implementation of a discovery server and integration is provided by Spring Boot.
