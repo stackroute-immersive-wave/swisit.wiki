@@ -45,13 +45,11 @@ The need for this micro-service arouse when the order of the documents returned 
 
 Initially the term bank service was a part of intent parser service, as in everytime at the runtime the user has to communicate with the neo4j and the api to fetch the terms but later it seemed to be a bottleneck approach so it was made a seperate micro-service.
 
-With this the domain expert searches for the synonyms and antonyms for a term present in neo4j and these get saved in the neo4j so that the the graph is enriched with terms.
+With this the domain expert selects a term to fetch its respective synonyms and antonyms and select the most appropriate synonyms and antonyms for that term and specify the weight for each of the selected ones.
 
 This micro-service is basically to enrich our database with more similar terms with their respective weights and the relationships so as to get more accurate results.
 
 It used Words API to fetch synonyms and antonyms for a particular term.
-
-Then the domain expert selects a term to fetch its respective synonyms and antonyms and select the most appropriate synonyms and antonyms for that term and specify the weight for each of the selected ones.
 
 These synonyms and antonyms then get stored in the database related to their particular intents with the relationship and weight specified.
 
