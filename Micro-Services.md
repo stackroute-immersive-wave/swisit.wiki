@@ -40,7 +40,6 @@ The Intent parser then finally inserting the URLs based on the concepts with con
 
 ****Term Bank Service****
 
-
 The need for this micro-service arouse when the order of the documents returned by the Intent Parser service is somewhat not relevant to the intent of the user. This is because of the lack of terms present in our database. So, to overcome this we have Term Bank Service.
 
 Initially the term bank service was a part of intent parser service, as in everytime at the runtime the user has to communicate with the neo4j and the api to fetch the terms but later it seemed to be a bottleneck approach so it was made a seperate micro-service.
