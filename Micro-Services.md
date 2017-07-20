@@ -32,7 +32,7 @@ The parser creates a document model that is of the form of a _**HashMap of HashM
 
 The purpose of the intent parser is to provide the accurate document corresponding to the concept selected by the user.
 
-In Intent parser we creates the algorithm for calculating the confidence score of the intents having the relationship of indicator and counter indicator with the terms, based on the occurrence of terms in particular tags with respect to its intensity to enhance the accuracy of the document which we get from the document parser.
+In Intent parser we create the algorithm for calculating the confidence score of the intents having the relationship of indicator and counter indicator with the terms, it consumes input through Kafka in the form of document having term and intensity based on the occurrence of terms in particular tags with respect to its intensity to improve the accuracy of the document which we get from the document parser. And it also fetches data from neo4j having an intent graph showing the relationship of the indicatorOf and counterIndicatorOf with the terms along with a property of weight, Then confidence score is calculated.
 
 The Intent parser then finally inserting the URLs based on the concepts with confidence score and intent in the neo4j graph database.
 
